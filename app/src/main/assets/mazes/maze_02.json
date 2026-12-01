@@ -1,0 +1,86 @@
+{
+  "id": 2,
+  "title": "Escolha o caminho",
+  "tier": "Iniciante",
+  "concept": "Alcançabilidade",
+  "start": "A",
+  "initialOrientation": "UP",
+  "requiredExitOrientation": null,
+  "nodes": [
+    {
+      "id": "A",
+      "x": 0,
+      "y": 0,
+      "face": "FRONT",
+      "canRotate": false,
+      "flipTo": null,
+      "isExit": false
+    },
+    {
+      "id": "B",
+      "x": 1,
+      "y": 0,
+      "face": "FRONT",
+      "canRotate": false,
+      "flipTo": null,
+      "isExit": false
+    },
+    {
+      "id": "C",
+      "x": 1,
+      "y": 1,
+      "face": "FRONT",
+      "canRotate": false,
+      "flipTo": null,
+      "isExit": false
+    },
+    {
+      "id": "D",
+      "x": 2,
+      "y": 1,
+      "face": "FRONT",
+      "canRotate": false,
+      "flipTo": null,
+      "isExit": true
+    },
+    {
+      "id": "E",
+      "x": 2,
+      "y": 0,
+      "face": "FRONT",
+      "canRotate": false,
+      "flipTo": null,
+      "isExit": false
+    }
+  ],
+  "passages": [
+    {
+      "from": "A",
+      "to": "B",
+      "direction": "RIGHT",
+      "doorOrientation": null,
+      "bidirectional": true
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "direction": "DOWN",
+      "doorOrientation": null,
+      "bidirectional": true
+    },
+    {
+      "from": "C",
+      "to": "D",
+      "direction": "RIGHT",
+      "doorOrientation": null,
+      "bidirectional": true
+    },
+    {
+      "from": "B",
+      "to": "E",
+      "direction": "RIGHT",
+      "doorOrientation": null,
+      "bidirectional": true
+    }
+  ]
+}

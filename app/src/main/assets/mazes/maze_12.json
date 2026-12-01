@@ -1,0 +1,54 @@
+{
+  "id": 12,
+  "title": "Orientação final",
+  "tier": "Avançado",
+  "concept": "Saída condicionada",
+  "start": "A",
+  "initialOrientation": "UP",
+  "requiredExitOrientation": "DOWN",
+  "nodes": [
+    {
+      "id": "A",
+      "x": 0,
+      "y": 0,
+      "face": "FRONT",
+      "canRotate": true,
+      "flipTo": null,
+      "isExit": false
+    },
+    {
+      "id": "B",
+      "x": 1,
+      "y": 0,
+      "face": "FRONT",
+      "canRotate": true,
+      "flipTo": null,
+      "isExit": false
+    },
+    {
+      "id": "C",
+      "x": 2,
+      "y": 0,
+      "face": "FRONT",
+      "canRotate": false,
+      "flipTo": null,
+      "isExit": true
+    }
+  ],
+  "passages": [
+    {
+      "from": "A",
+      "to": "B",
+      "direction": "RIGHT",
+      "doorOrientation": "RIGHT",
+      "bidirectional": true
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "direction": "RIGHT",
+      "doorOrientation": "RIGHT",
+      "bidirectional": true
+    }
+  ]
+}

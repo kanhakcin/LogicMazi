@@ -1,0 +1,79 @@
+{
+  "id": 7,
+  "title": "Duas faces",
+  "tier": "Intermediário",
+  "concept": "Planejamento entre faces",
+  "start": "A",
+  "initialOrientation": "UP",
+  "requiredExitOrientation": null,
+  "nodes": [
+    {
+      "id": "A",
+      "x": 0,
+      "y": 0,
+      "face": "FRONT",
+      "canRotate": false,
+      "flipTo": null,
+      "isExit": false
+    },
+    {
+      "id": "B",
+      "x": 1,
+      "y": 0,
+      "face": "FRONT",
+      "canRotate": false,
+      "flipTo": "X",
+      "isExit": false
+    },
+    {
+      "id": "X",
+      "x": 1,
+      "y": 0,
+      "face": "BACK",
+      "canRotate": false,
+      "flipTo": "B",
+      "isExit": false
+    },
+    {
+      "id": "Y",
+      "x": 1,
+      "y": 1,
+      "face": "BACK",
+      "canRotate": false,
+      "flipTo": null,
+      "isExit": false
+    },
+    {
+      "id": "Z",
+      "x": 2,
+      "y": 1,
+      "face": "BACK",
+      "canRotate": false,
+      "flipTo": null,
+      "isExit": true
+    }
+  ],
+  "passages": [
+    {
+      "from": "A",
+      "to": "B",
+      "direction": "RIGHT",
+      "doorOrientation": null,
+      "bidirectional": true
+    },
+    {
+      "from": "X",
+      "to": "Y",
+      "direction": "DOWN",
+      "doorOrientation": null,
+      "bidirectional": true
+    },
+    {
+      "from": "Y",
+      "to": "Z",
+      "direction": "RIGHT",
+      "doorOrientation": null,
+      "bidirectional": true
+    }
+  ]
+}

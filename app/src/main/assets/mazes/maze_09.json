@@ -1,0 +1,54 @@
+{
+  "id": 9,
+  "title": "Portas em sequência",
+  "tier": "Avançado",
+  "concept": "Condições encadeadas",
+  "start": "A",
+  "initialOrientation": "UP",
+  "requiredExitOrientation": null,
+  "nodes": [
+    {
+      "id": "A",
+      "x": 0,
+      "y": 0,
+      "face": "FRONT",
+      "canRotate": true,
+      "flipTo": null,
+      "isExit": false
+    },
+    {
+      "id": "B",
+      "x": 1,
+      "y": 0,
+      "face": "FRONT",
+      "canRotate": true,
+      "flipTo": null,
+      "isExit": false
+    },
+    {
+      "id": "C",
+      "x": 2,
+      "y": 0,
+      "face": "FRONT",
+      "canRotate": false,
+      "flipTo": null,
+      "isExit": true
+    }
+  ],
+  "passages": [
+    {
+      "from": "A",
+      "to": "B",
+      "direction": "RIGHT",
+      "doorOrientation": "RIGHT",
+      "bidirectional": true
+    },
+    {
+      "from": "B",
+      "to": "C",
+      "direction": "RIGHT",
+      "doorOrientation": "RIGHT",
+      "bidirectional": true
+    }
+  ]
+}
